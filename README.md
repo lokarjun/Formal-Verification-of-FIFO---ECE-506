@@ -17,15 +17,15 @@ What is checked:
 
 ```
 rtl/sync_fifo.sv            FIFO RTL
-formal/sync_fifo_checker.sv Checker module and bind (assertions, covers, scoreboard)
-scripts/run.tcl             JasperGold script
+sync_fifo_checker.sv Checker module and bind (assertions, covers, scoreboard)
+run.tcl             JasperGold script
 docs/                       Proposal and final report
 ```
 
 ## Running
 
 ```
-cd scripts
+cd sync_fifo
 jg run.tcl
 ```
 
