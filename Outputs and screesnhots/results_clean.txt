@@ -1,0 +1,93 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2022.12p002 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+    Host Name: mo.ece.pdx.edu
+    User Name: bhavanas
+    Printed on: Tuesday, Dec 8, 2026 12:39:36 PM PST
+    Working Directory: /u/bhavanas/LOKI_Project
+
+
+==============================================================
+RESULTS
+==============================================================
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+       Name                                                                                             |    Result    |  Engine  |  Bound  |  Time    
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]----------------------------------------------------------------------------------------------------------------------------------------
+[1]   sync_fifo.sync_fifo_sidemodule_inst.ast_scoreboard_data1                                               proven          Hp     Infinite    0.351 s      
+[2]   sync_fifo.sync_fifo_sidemodule_inst.ast_scoreboard_data1:precondition1                                 covered         Ht            2    0.006 s      
+[3]   sync_fifo.sync_fifo_sidemodule_inst.ast_scoreboard_data2                                               proven          Hp     Infinite    6.167 s      
+[4]   sync_fifo.sync_fifo_sidemodule_inst.ast_scoreboard_data2:precondition1                                 covered         Ht            3    0.017 s      
+[5]   sync_fifo.sync_fifo_sidemodule_inst.ast_scoreboard_ordering                                            proven          N      Infinite    0.061 s      
+[6]   sync_fifo.sync_fifo_sidemodule_inst.ast_scoreboard_ordering:precondition1                              covered         Ht            3    0.017 s      
+[7]   sync_fifo.sync_fifo_sidemodule_inst.ast_full_empty_mutex                                               proven          Hp     Infinite    0.010 s      
+[8]   sync_fifo.sync_fifo_sidemodule_inst.ast_wptr_stable_when_full                                          proven          Hp     Infinite    0.266 s      
+[9]   sync_fifo.sync_fifo_sidemodule_inst.ast_wptr_stable_when_full:precondition1                            covered         Ht            8    0.188 s      
+[10]  sync_fifo.sync_fifo_sidemodule_inst.ast_rptr_stable_when_empty                                         proven          Ht     Infinite    0.014 s      
+[11]  sync_fifo.sync_fifo_sidemodule_inst.ast_rptr_stable_when_empty:precondition1                           covered         Hp            1    0.040 s      
+[12]  sync_fifo.sync_fifo_sidemodule_inst.ast_wptr_change_only_on_write                                      proven          Hp     Infinite    0.267 s      
+[13]  sync_fifo.sync_fifo_sidemodule_inst.ast_wptr_change_only_on_write:precondition1                        covered         Ht            2    0.006 s      
+[14]  sync_fifo.sync_fifo_sidemodule_inst.ast_rptr_change_only_on_read                                       proven          Ht     Infinite    0.015 s      
+[15]  sync_fifo.sync_fifo_sidemodule_inst.ast_rptr_change_only_on_read:precondition1                         covered         Ht            3    0.017 s      
+[16]  sync_fifo.sync_fifo_sidemodule_inst.c_reach_full                                                       covered         Ht            8    0.199 s      
+[17]  sync_fifo.sync_fifo_sidemodule_inst.c_reach_empty                                                      covered         Hp            1    0.040 s      
+[18]  sync_fifo.sync_fifo_sidemodule_inst.c_full_to_empty                                                    covered         B            15    0.017 s      
+[19]  sync_fifo.sync_fifo_sidemodule_inst.c_empty_to_full                                                    covered         Ht            8    0.199 s      
+[20]  sync_fifo.sync_fifo_sidemodule_inst.ast_reset_values                                                   proven          Hp     Infinite    0.009 s      
+[21]  sync_fifo.sync_fifo_sidemodule_inst.ast_reset_values:precondition1                                     unreachable     PRE    Infinite    0.000 s      
+[22]  sync_fifo.sync_fifo_sidemodule_inst.ast_empty_iff_count_zero                                           proven          Hp     Infinite    0.267 s      
+[23]  sync_fifo.sync_fifo_sidemodule_inst.ast_full_iff_count_max                                             proven          Hp     Infinite    0.267 s      
+[24]  sync_fifo.sync_fifo_sidemodule_inst.ast_wptr_incr_on_push                                              proven          Hp     Infinite    0.267 s      
+[25]  sync_fifo.sync_fifo_sidemodule_inst.ast_wptr_incr_on_push:precondition1                                covered         Hp            1    0.040 s      
+[26]  sync_fifo.sync_fifo_sidemodule_inst.ast_rptr_incr_on_pop                                               proven          Hp     Infinite    0.268 s      
+[27]  sync_fifo.sync_fifo_sidemodule_inst.ast_rptr_incr_on_pop:precondition1                                 covered         Ht            2    0.006 s      
+[28]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[0].ast_mem_stable_when_full                         proven          Hp     Infinite    0.268 s      
+[29]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[0].ast_mem_stable_when_full:precondition1           covered         Ht            8    0.188 s      
+[30]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[1].ast_mem_stable_when_full                         proven          Hp     Infinite    0.268 s      
+[31]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[1].ast_mem_stable_when_full:precondition1           covered         Ht            8    0.188 s      
+[32]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[2].ast_mem_stable_when_full                         proven          Hp     Infinite    0.268 s      
+[33]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[2].ast_mem_stable_when_full:precondition1           covered         Ht            8    0.188 s      
+[34]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[3].ast_mem_stable_when_full                         proven          Hp     Infinite    0.268 s      
+[35]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[3].ast_mem_stable_when_full:precondition1           covered         Ht            8    0.188 s      
+[36]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[4].ast_mem_stable_when_full                         proven          Hp     Infinite    0.269 s      
+[37]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[4].ast_mem_stable_when_full:precondition1           covered         Ht            8    0.188 s      
+[38]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[5].ast_mem_stable_when_full                         proven          Hp     Infinite    0.269 s      
+[39]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[5].ast_mem_stable_when_full:precondition1           covered         Ht            8    0.188 s      
+[40]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[6].ast_mem_stable_when_full                         proven          Hp     Infinite    0.269 s      
+[41]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[6].ast_mem_stable_when_full:precondition1           covered         Ht            8    0.188 s      
+[42]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[7].ast_mem_stable_when_full                         proven          Hp     Infinite    0.269 s      
+[43]  sync_fifo.sync_fifo_sidemodule_inst.gen_mem_stable[7].ast_mem_stable_when_full:precondition1           covered         Ht            8    0.188 s      
+[44]  sync_fifo.sync_fifo_sidemodule_inst.ast_dout_stable_when_empty                                         proven          Hp     Infinite    0.270 s      
+[45]  sync_fifo.sync_fifo_sidemodule_inst.ast_dout_stable_when_empty:precondition1                           covered         Hp            1    0.040 s      
+[46]  sync_fifo.sync_fifo_sidemodule_inst.ast_push_pop_count_stable                                          proven          Hp     Infinite    0.270 s      
+[47]  sync_fifo.sync_fifo_sidemodule_inst.ast_push_pop_count_stable:precondition1                            covered         Ht            2    0.006 s      
+[48]  sync_fifo.sync_fifo_sidemodule_inst.ast_count_matches_ptrs                                             proven          Hp     Infinite    0.270 s      
+[49]  sync_fifo.sync_fifo_sidemodule_inst.ast_count_in_range                                                 proven          Hp     Infinite    0.270 s      
+[50]  sync_fifo.sync_fifo_sidemodule_inst.ast_position_in_range                                              proven          Hp     Infinite    0.270 s      
+[51]  sync_fifo.sync_fifo_sidemodule_inst.ast_position_in_range:precondition1                                covered         Ht            2    0.006 s      
+[52]  sync_fifo.sync_fifo_sidemodule_inst.ast_tracker_order                                                  proven          N      Infinite    0.020 s      
+[53]  sync_fifo.sync_fifo_sidemodule_inst.ast_tracker_order:precondition1                                    covered         Ht            3    0.028 s      
+[54]  sync_fifo.sync_fifo_sidemodule_inst.ast_tracked_entry_in_mem                                           proven          Hp     Infinite    0.271 s      
+[55]  sync_fifo.sync_fifo_sidemodule_inst.ast_tracked_entry_in_mem:precondition1                             covered         Ht            2    0.006 s      
+[56]  sync_fifo.sync_fifo_sidemodule_inst.ast_tracked_entry2_in_mem                                          proven          Hp     Infinite    6.167 s      
+[57]  sync_fifo.sync_fifo_sidemodule_inst.ast_tracked_entry2_in_mem:precondition1                            covered         Ht            3    0.017 s      
+[58]  sync_fifo.sync_fifo_sidemodule_inst.c_wptr_wrap                                                        covered         Ht            8    0.208 s      
+[59]  sync_fifo.sync_fifo_sidemodule_inst.c_rptr_wrap                                                        covered         Ht            9    0.285 s      
+[60]  sync_fifo.sync_fifo_sidemodule_inst.c_write_when_full                                                  covered         Ht            8    0.188 s      
+[61]  sync_fifo.sync_fifo_sidemodule_inst.c_read_when_empty                                                  covered         Hp            1    0.040 s      
+[62]  sync_fifo.sync_fifo_sidemodule_inst.gen_push_pop[1].c_push_pop_at_count                                covered         Ht            2    0.006 s      
+[63]  sync_fifo.sync_fifo_sidemodule_inst.gen_push_pop[2].c_push_pop_at_count                                covered         Ht            3    0.028 s      
+[64]  sync_fifo.sync_fifo_sidemodule_inst.gen_push_pop[3].c_push_pop_at_count                                covered         Ht            4    0.037 s      
+[65]  sync_fifo.sync_fifo_sidemodule_inst.gen_push_pop[4].c_push_pop_at_count                                covered         Ht            5    0.048 s      
+[66]  sync_fifo.sync_fifo_sidemodule_inst.gen_push_pop[5].c_push_pop_at_count                                covered         Ht            6    0.104 s      
+[67]  sync_fifo.sync_fifo_sidemodule_inst.gen_push_pop[6].c_push_pop_at_count                                covered         Ht            7    0.165 s      
+[68]  sync_fifo.sync_fifo_sidemodule_inst.c_track_deepest                                                    covered         Ht           14    1.820 s      
+[69]  sync_fifo.sync_fifo_sidemodule_inst.c_track_after_wrap                                                 covered         Ht           11    0.826 s      
+[70]  sync_fifo.sync_fifo_sidemodule_inst.c_tracking                                                         covered         Ht            2    0.006 s      
+[71]  sync_fifo.sync_fifo_sidemodule_inst.c_tracking2                                                        covered         Ht            3    0.017 s      
+[72]  sync_fifo.sync_fifo_sidemodule_inst.c_track1_read                                                      covered         Ht            2    0.006 s      
+[73]  sync_fifo.sync_fifo_sidemodule_inst.c_track2_read                                                      covered         Ht            3    0.017 s      
