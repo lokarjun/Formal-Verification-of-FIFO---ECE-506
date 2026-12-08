@@ -17,7 +17,7 @@ What is checked:
 
 ```
 sync_fifo.sv            FIFO RTL
-sync_fifo_checker.sv Checker module and bind (assertions, covers, scoreboard)
+syncfifo_sidemodule.sv Checker module and bind (assertions, covers, scoreboard)
 run.tcl             JasperGold script
 docs/                       Proposal and final report
 ```
